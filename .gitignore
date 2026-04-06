@@ -1,0 +1,10 @@
+﻿ # Python
+__pycache__/
+*.py[cod]
+*.class
+.idea/
+.vscode/
+.TurboVPN/
+.VirtualBox/
+.android/
+.DS_Store
